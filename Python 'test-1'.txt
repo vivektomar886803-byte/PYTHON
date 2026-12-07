@@ -1,0 +1,190 @@
+1. What is Python, and who created it?
+
+Answer:  Python is a high-level, readable, general-purpose programming language. It was created by Guido van Rossum, 
+         who began developing it in December 1989 and named it after the British comedy group Monty Python's Flying Circus.
+
+2. When was the first version of Python released, and what is the current version?
+
+Answer:  • First release: February 1991 (Python 0.9.0); Python 1.0 was released in January 1994.
+         • Current version: Python 3.15.2 (with Python 3.15.0 released in October 2026) on Python.
+
+
+3. Where is Python being used
+
+Answer: Python is widely used across backend web development with frameworks like Django and FastAPI,
+        data science and analytics with pandas and NumPy, AI and machine learning with PyTorch and TensorFlow,
+        DevOps and scripting automation, financial modeling, and automated testing.
+
+
+5. What is PEP 8, and why do developers use it?
+Answer:   PEP 8 is Python’s official style guide that standardizes code formatting—like 4-space indentation, naming conventions,
+          and line lengths. Teams follow it so code looks uniform across contributors, making code reviews faster and maintenance much easier.
+
+
+
+6. What is pip, and why do we use it?
+
+ Answer: pip is Python’s standard package manager. We use it from the command line to install, upgrade, and manage third-party libraries 
+         and dependencies from the Python Package Index (PyPI), typically alongside virtual environments.
+
+
+
+7. Difference between high-level and low-level languages (with examples)
+
+Answer:  High-level languages abstract away hardware details like memory management and CPU registers, 
+         letting developers focus on business logic—Python is a classic example. Low-level languages sit much closer to hardware,
+          offering direct memory control and maximum speed at the cost of complexity—Assembly and C are common examples.
+
+
+
+8. Difference between an interpreted language and a compiled language (with examples)
+
+ Answer: A compiled language translates the entire source code directly into machine code ahead of time to produce a standalone executable,
+         like C++ or Go, which makes execution very fast. An interpreted language executes instructions at runtime through an interpreter or virtual
+         machine rather than pre-compiling to native machine code, like Python or JavaScript, which makes development and cross-platform portability much faster."
+
+
+
+9. Difference between statically typed and dynamically typed languages (with examples)
+
+ Answer: In statically typed languages like Java or C++, variable types are checked at compile time and cannot change later, which catches type bugs early.
+         In dynamically typed languages like Python, variables are just labels bound to objects at runtime, so a variable can point to an integer first and a string
+         later—giving flexibility, though type errors surface at runtime unless we use type hints and linters like mypy.
+
+
+
+10. Difference between strongly typed and weakly typed languages (with examples)
+
+ Answer: Strongly typed languages enforce strict type boundaries and refuse implicit conversions between incompatible types—for instance,
+         in Python, '5' + 2 throws a TypeError. Weakly typed languages silently coerce types behind the scenes—for example, in JavaScript, '5' + 2 automatically turns into '52'.
+
+
+
+11. How does CPython run a Python program end to end?
+
+ Answer:  When we run a .py file, CPython goes through a three-step pipeline:
+          a) Source file (.py): CPython reads our plain-text code, parses it into an Abstract Syntax Tree (AST), and compiles it.
+          b) Bytecode (.pyc): That compilation produces low-level, platform-independent bytecode instructions.
+          c) PVM (Python Virtual Machine): The PVM acts as the runtime execution loop that reads bytecode instructions one by one and executes them on the host OS.
+          d) __pycache__: When modules are imported, CPython caches their compiled .pyc files inside __pycache__ so subsequent runs skip recompilation and start faster.
+
+
+
+12. Why do we say CPython is both compiled and interpreted?
+
+ Answer:  Because execution happens in two distinct stages: CPython first compiles .py source code into intermediate bytecode, and then interprets that bytecode
+          instruction by instruction inside the Python Virtual Machine.
+
+
+
+13. Differences among CPython, PyPy, Jython, and IronPython (with examples)
+
+ Answer: These are different implementations of the Python language specification:
+        • CPython is the default reference implementation written in C, offering full compatibility with C extensions like NumPy.
+        • PyPy uses a Just-In-Time (JIT) compiler, which can make long-running, CPU-heavy pure-Python loops significantly faster.
+        • Jython compiles Python to Java bytecode to run on the JVM, allowing direct imports of Java libraries.
+        • IronPython targets the .NET Common Language Runtime (CLR) so Python code can interact seamlessly with C# and .NET frameworks.
+
+
+
+14. What are variables and keywords, and what are five variable naming rules?
+
+ Answer: In Python, a variable is a named reference pointing to an object in memory, whereas a keyword is a reserved word with fixed syntactic
+          meaning like if, def, class, or None that cannot be used as a name. The five core naming rules are:
+         1. Must start with a letter or underscore (_).
+         2. Cannot start with a number.
+         3. Can only contain letters, numbers, and underscores.
+         4. Cannot be a reserved keyword.
+         5. Identifiers are case-sensitive (total and Total are distinct)."
+
+
+
+15. What are Python’s common built-in data types?
+
+ Answer:  Python groups its built-in types into seven categories:
+          • Text: str
+          • Numeric: int, float, complex
+          • Sequence: list, tuple, range
+          • Mapping: dict
+          • Set: set, frozenset
+          • Boolean: bool
+          • Binary & None: bytes, bytearray, memoryview, and NoneType
+
+
+
+16. Explain Python naming conventions and case styles.
+
+ Answer:  Under PEP 8, we use snake_case for variables and functions (user_balance), PascalCase for classes (LoanApplication), 
+          and UPPER_SNAKE_CASE for constants (MAX_RETRIES). Comparing the styles: snake_case uses lowercase with underscores; UPPER_SNAKE_CASE uses all caps with underscores;
+          camelCase starts lowercase and capitalizes subsequent words (userBalance, common in JavaScript/Java); and PascalCase capitalizes every word (UserBalance).
+
+
+
+17. Difference between type() and isinstance() (with examples)
+
+ Answer:  type() checks the exact class of an object and ignores inheritance, whereas isinstance() returns True for the class and any of its subclasses.
+          For example, because bool subclasses int, isinstance(True, int) is True, while type(True) is int is False. In production code, isinstance() 
+          is preferred because it respects inheritance.
+
+
+
+18. What is the walrus operator (:=)?
+
+ Answer: Introduced in Python 3.8, the walrus operator (:=) is an assignment expression that assigns a value to a variable and returns that value within the
+          same expression. It is great for avoiding duplicate function calls—for example, if (n := len(items)) > 10: lets us check the length and reuse n inside the block.
+
+
+
+19. Difference between == and is (with examples)
+
+ Answer: '==' checks value equality—whether two objects hold the same data—whereas is checks object identity, meaning whether both variables point to the 
+          exact same memory address (id()). For example, if a =  and b = , a == b is True, but a is b is False because they are two separate list objects. In practice,
+          we use is mainly when checking singletons like if x is None:.
+
+
+
+20. Difference between / and // (with positive and negative examples)
+
+ Answer:  '/' is true division and always returns a float, whereas // is floor division, which rounds the quotient down toward negative infinity.
+           With positive numbers, 7 / 2 is 3.5 and 7 // 2 is 3. With negative numbers—a classic interview trap—-7 / 2 is -3.5, while -7 // 2 is -4, because -4 
+          is the next integer down toward negative infinity.
+
+
+
+21. Difference between implicit and explicit type conversion (with examples)
+
+ Answer:  Implicit conversion happens automatically when Python promotes a narrower numeric type to a wider one to avoid losing precision—for instance,
+          5 + 2.5 automatically converts 5 to a float to return 7.5. Explicit conversion, or type casting, is when we manually convert a value using constructors 
+          like int('42') or str(100).
+
+
+
+22. Membership, identity, logical, and bitwise operators + chained comparisons
+
+ Answer: 
+        • Membership operators test containment: in, not in.
+        • Identity operators test memory reference: is, is not.
+        • Logical operators combine boolean conditions with short-circuiting: and, or, not.
+        • Bitwise operators manipulate individual bits: & (AND), | (OR), ^ (XOR), ~ (NOT), << (left shift), >> (right shift).
+        • a) Chained comparisons (a < b < c): Python evaluates this as (a < b) and (b < c), with two optimizations: b is evaluated only once, 
+           and it short-circuits immediately if a < b is False.
+
+
+
+23. What are operator precedence and associativity in Python?
+
+ Answer:  Precedence determines which operator executes first when an expression mixes different operators—for example, ** runs before * and /, 
+          which run before + and -, so 2 + 3 * 4 evaluates to 14. Associativity breaks ties when operators share the same precedence level: most operators 
+          associate left-to-right, so 10 - 4 - 2 runs as (10 - 4) - 2 = 4, whereas exponentiation (**) and assignment (=, :=) associate right-to-left, so 2 ** 3 ** 2 
+          runs as 2 ** (3 ** 2) = 512.
+
+
+
+
+
+
+
+
+
+
+
