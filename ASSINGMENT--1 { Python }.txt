@@ -1,0 +1,115 @@
+# 1. What is Python?
+# Python is a high-level, interpreted, general-purpose programming language.
+
+
+# 2. Areas where Python is used:
+# Web Development, AI, ML, Data Science, Automation,
+# Data Analysis, Game Development, Robotics and Cybersecurity.
+
+
+# 3. High-Level and Low-Level Language:
+# High-Level: Easy for humans to understand. Example: Python.
+# Low-Level: Close to computer hardware. Example: Assembly.
+
+
+# 4. Interpreted and Compiled Language:
+# Interpreted: Executed through an interpreter. Example: Python.
+# Compiled: Translated into machine code before execution. Example: C.
+
+
+# 5. Statically Typed and Dynamically Typed:
+# Static: Type checking at compile time. Example: Java.
+# Dynamic: Type checking at runtime. Example: Python.
+
+
+# 6. Weakly Typed and Strongly Typed:
+# Strongly Typed: Does not freely convert incompatible types. Example: Python.
+# Weakly Typed: Allows more implicit type conversions. Example: JavaScript.
+
+
+# 7. What is .PYC File?
+# .pyc is a compiled Python bytecode file.
+# It is commonly created when Python imports a module.
+
+
+# 8. What is PVM?
+# PVM stands for Python Virtual Machine.
+# It executes Python bytecode.
+
+
+# 9. How Python Internally Works:
+# Source Code (.py)
+#       ↓
+# Compiler
+#       ↓
+# Bytecode
+#       ↓
+# Python Virtual Machine
+#       ↓
+# Output
+
+
+# 10. What is PEP 8?
+# PEP 8 is the official Python style guide.
+# It helps developers write clean and readable code.
+
+
+# 11. What is PIP?
+# PIP stands for Pip Installs Packages.
+# It is used to install and manage Python packages.
+
+
+# Examples:
+# pip install numpy
+# pip install pandas
+# pip list
+# pip uninstall numpy
+
+
+# 12. What is a Variable?
+# A variable is a name used to store or refer to a value.
+
+
+name = "Rahul"
+age = 20
+
+
+# 13. Variable Naming Rules:
+# 1. Must start with a letter or underscore.
+# 2. Cannot start with a number.
+# 3. Can contain letters, numbers and underscores.
+# 4. Spaces are not allowed.
+# 5. Special characters are not allowed.
+# 6. Keywords cannot be used as variable names.
+# 7. Variable names are case-sensitive.
+
+
+# 14. What is a Data Type?
+# A data type defines the type of value.
+
+
+# Python Data Types:
+# int
+# float
+# complex
+# str
+# bool
+# list
+# tuple
+# range
+# dict
+# set
+# frozenset
+# bytes
+# bytearray
+# memoryview
+# NoneType
+
+
+# 15. What is a Keyword?
+# Keywords are reserved words that have special meanings in Python.
+
+
+# Examples:
+# if, else, elif, for, while, break, continue,
+# def, class, return, import, True, False, None.
